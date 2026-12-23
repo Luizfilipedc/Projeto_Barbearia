@@ -1,0 +1,15 @@
+# Dependencies & build
+node_modules/
+dist/
+
+# Local SQLite database and session secret
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+*.log

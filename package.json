@@ -1,0 +1,12 @@
+{
+  "name": "barberflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema Web Multi-Barbearia para gestão de cadeiras, barbeiros, tempo de atendimento, disponibilidade e agendamentos.",
+  "scripts": {
+    "start": "node server/index.ts",
+    "dev": "node --watch server/index.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
